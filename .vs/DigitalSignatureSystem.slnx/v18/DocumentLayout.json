@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Projects\\DigitalSignatureSystem\\DigitalSignatureSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C7FD9B35-80A8-4057-88EA-81A20C232EA6}|DigitalSignatureSystem.csproj|C:\\Projects\\DigitalSignatureSystem\\DigitalSignatureSystem\\default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7FD9B35-80A8-4057-88EA-81A20C232EA6}|DigitalSignatureSystem.csproj|solutionrelative:default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7FD9B35-80A8-4057-88EA-81A20C232EA6}|DigitalSignatureSystem.csproj|C:\\Projects\\DigitalSignatureSystem\\DigitalSignatureSystem\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{C7FD9B35-80A8-4057-88EA-81A20C232EA6}|DigitalSignatureSystem.csproj|solutionrelative:default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7FD9B35-80A8-4057-88EA-81A20C232EA6}|DigitalSignatureSystem.csproj|C:\\Projects\\DigitalSignatureSystem\\DigitalSignatureSystem\\bll\\signaturemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7FD9B35-80A8-4057-88EA-81A20C232EA6}|DigitalSignatureSystem.csproj|solutionrelative:bll\\signaturemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7FD9B35-80A8-4057-88EA-81A20C232EA6}|DigitalSignatureSystem.csproj|C:\\Projects\\DigitalSignatureSystem\\DigitalSignatureSystem\\dal\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7FD9B35-80A8-4057-88EA-81A20C232EA6}|DigitalSignatureSystem.csproj|solutionrelative:dal\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7FD9B35-80A8-4057-88EA-81A20C232EA6}|DigitalSignatureSystem.csproj|C:\\Projects\\DigitalSignatureSystem\\DigitalSignatureSystem\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{C7FD9B35-80A8-4057-88EA-81A20C232EA6}|DigitalSignatureSystem.csproj|solutionrelative:web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7FD9B35-80A8-4057-88EA-81A20C232EA6}|DigitalSignatureSystem.csproj|c:\\projects\\digitalsignaturesystem\\digitalsignaturesystem\\signaturehandler.ashx||{DAB1E6DB-4119-49A3-ACE3-0FE8F3E0669F}",
+      "RelativeMoniker": "D:0:0:{C7FD9B35-80A8-4057-88EA-81A20C232EA6}|DigitalSignatureSystem.csproj|solutionrelative:signaturehandler.ashx||{DAB1E6DB-4119-49A3-ACE3-0FE8F3E0669F}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SignatureHandler.ashx",
+              "DocumentMoniker": "C:\\Projects\\DigitalSignatureSystem\\DigitalSignatureSystem\\SignatureHandler.ashx",
+              "RelativeDocumentMoniker": "SignatureHandler.ashx",
+              "ToolTip": "C:\\Projects\\DigitalSignatureSystem\\DigitalSignatureSystem\\SignatureHandler.ashx",
+              "RelativeToolTip": "SignatureHandler.ashx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000192|",
+              "WhenOpened": "2026-02-26T05:40:18.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Projects\\DigitalSignatureSystem\\DigitalSignatureSystem\\Web.config",
+              "RelativeDocumentMoniker": "Web.config",
+              "ToolTip": "C:\\Projects\\DigitalSignatureSystem\\DigitalSignatureSystem\\Web.config",
+              "RelativeToolTip": "Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-02-26T04:55:43.752Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Default.aspx.cs",
+              "DocumentMoniker": "C:\\Projects\\DigitalSignatureSystem\\DigitalSignatureSystem\\Default.aspx.cs",
+              "RelativeDocumentMoniker": "Default.aspx.cs",
+              "ToolTip": "C:\\Projects\\DigitalSignatureSystem\\DigitalSignatureSystem\\Default.aspx.cs",
+              "RelativeToolTip": "Default.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T04:54:06.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Default.aspx",
+              "DocumentMoniker": "C:\\Projects\\DigitalSignatureSystem\\DigitalSignatureSystem\\Default.aspx",
+              "RelativeDocumentMoniker": "Default.aspx",
+              "ToolTip": "C:\\Projects\\DigitalSignatureSystem\\DigitalSignatureSystem\\Default.aspx",
+              "RelativeToolTip": "Default.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-02-26T04:37:41.778Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SignatureManager.cs",
+              "DocumentMoniker": "C:\\Projects\\DigitalSignatureSystem\\DigitalSignatureSystem\\BLL\\SignatureManager.cs",
+              "RelativeDocumentMoniker": "BLL\\SignatureManager.cs",
+              "ToolTip": "C:\\Projects\\DigitalSignatureSystem\\DigitalSignatureSystem\\BLL\\SignatureManager.cs",
+              "RelativeToolTip": "BLL\\SignatureManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T21:41:57.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DatabaseHelper.cs",
+              "DocumentMoniker": "C:\\Projects\\DigitalSignatureSystem\\DigitalSignatureSystem\\DAL\\DatabaseHelper.cs",
+              "RelativeDocumentMoniker": "DAL\\DatabaseHelper.cs",
+              "ToolTip": "C:\\Projects\\DigitalSignatureSystem\\DigitalSignatureSystem\\DAL\\DatabaseHelper.cs",
+              "RelativeToolTip": "DAL\\DatabaseHelper.cs",
+              "ViewState": "AgIAAMcAAAAAAAAAAADwv+wAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T21:42:45.939Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
